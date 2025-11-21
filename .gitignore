@@ -1,0 +1,74 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+*.spec
+
+# Virtual environment
+venv/
+.env/
+.venv/
+env/
+ENV/
+env.bak/
+
+# Environment variables
+*.env
+*.env.*
+!.env.example
+
+# Byte-compiled / optimized
+*.pyc
+*.pyo
+
+# Cache
+.cache/
+pytest_cache/
+mypy_cache/
+.coverage
+htmlcov/
+
+# Logs
+logs/
+*.log
+
+# --------------------
+# FastAPI / Uvicorn
+# --------------------
+# Uvicorn reload file
+*.pid
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --------------------
+# Docker
+# --------------------
+# Docker-related files (if generated)
+docker-compose.override.yml
+**/.dockerignore~
+
+# --------------------
+# OS Specific
+# --------------------
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
